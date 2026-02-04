@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Escritório Líder</title>
+
+    <link rel="icon" href="img/loguinha.png">
+    <link rel="stylesheet" href="politica-privacidade.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="Lider.html" class="logo">
+                <img src="img/LiderCont.png" alt="Líder Contabilidade">
+            </a>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <section class="privacy-header">
+        <div class="container">
+            <h1 class="privacy-title">POLÍTICA DE PRIVACIDADE</h1>
+        </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="privacy-content">
+        <div class="container">
+            A sua privacidade é importante para nós. É política do Escritório Líder Contabilidade respeitar a sua
+            privacidade em relação a qualquer informação pessoal que possamos coletar por meio do nosso site.
+            <br><br>
+
+            Solicitamos informações pessoais apenas quando realmente necessárias para prestar atendimento e responder
+            às solicitações enviadas pelo usuário. A coleta é feita de forma justa e legal, com o conhecimento e
+            consentimento do titular dos dados, sempre informando a finalidade do uso.
+            <br><br>
+
+            Os dados coletados por meio do formulário do site, como nome, telefone/WhatsApp, assunto e mensagem,
+            são utilizados exclusivamente para contato e resposta às solicitações, sendo enviados diretamente
+            para o e-mail do escritório.
+            <br><br>
+
+            As informações são mantidas apenas pelo tempo necessário para cumprir a finalidade para a qual foram
+            coletadas. Adotamos medidas de segurança adequadas para proteger os dados contra acessos não autorizados,
+            perdas, divulgações ou usos indevidos.
+            <br><br>
+
+            Não compartilhamos informações pessoais com terceiros, exceto quando exigido por lei ou por autoridades
+            competentes.
+            <br><br>
+
+            Nosso site pode conter links para sites externos que não são operados por nós. Não nos responsabilizamos
+            pelas práticas de privacidade ou pelo conteúdo desses sites.
+            <br><br>
+
+            O usuário é livre para recusar o fornecimento de informações pessoais, ciente de que isso pode limitar
+            a possibilidade de atendimento ou resposta às solicitações.
+            <br><br>
+
+            O uso continuado deste site será considerado como aceitação desta Política de Privacidade.
+            <br><br>
+
+            Em caso de dúvidas sobre como tratamos dados pessoais, o usuário pode entrar em contato conosco por
+            nossos canais de atendimento.
+            <br><br>
+
+            Compromisso do Usuário:
+            <br>
+
+            O usuário compromete-se a fazer uso adequado do site e de suas funcionalidades, não praticando atividades
+            ilegais, contrárias à boa-fé, à ordem pública ou aos direitos de terceiros, bem como não causar danos
+            aos sistemas ou à segurança do site.
+            <br><br>
+
+            Esta política é efetiva a partir de [data de publicação no site].
+            <br>
+        </div>
+    </section>
+
+    <button class="botão-de-voltar" onclick="history.back(link)">Voltar</button>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-section">
+                <img src="img/LiderCont.png" alt="Líder Contabilidade" class="footer-logo-img">
+                <p class="footer-copyright">
+                    © 2026 Todos os Direitos Reservados
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="footer-title">Nossas Redes</h3>
+
+                <div class="social-icons">
+                    <a href="mailto:contabillider01@gmail.com" class="social-icon" title="Email">
+                        <img src="img/email.png" alt="Email">
+                    </a>
+
+                    <a href="https://instagram.com" class="social-icon" title="Instagram" target="_blank">
+                        <img src="img/insta.png" alt="Instagram">
+                    </a>
+
+                    <a href="https://wa.me/message/ZR6JBB7FMOCEO1" class="social-icon" title="WhatsApp" target="_blank">
+                        <img src="img/wats.png" alt="WhatsApp">
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="footer-title">Tópicos</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Serviços</a></li>
+                    <li><a href="#">Quem Somos</a></li>
+                    <li><a href="#">Nossa Equipe</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="footer-title">Endereço</h3>
+                <address class="footer-address">
+                    <p>Rua Governador Valadares,<br>nº 713, Centro</p>
+                    <p class="footer-cep">CEP: 38.740-084</p>
+                </address>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', function () {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function () {
+                navLinks.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
